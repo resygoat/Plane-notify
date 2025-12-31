@@ -1,0 +1,7 @@
+2025-07-21 17:38:03,427 - pull_opensky() takes 1 positional argument but 2 were given
+2025-07-21 17:38:03,428 - Traceback (most recent call last):
+  File "/Users/harryzelnick/plane-notify/main.py", line 218, in <module>
+    planeData, failed = pull_opensky(planes, main_config)
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+TypeError: pull_opensky() takes 1 positional argument but 2 were given
+
